@@ -162,6 +162,18 @@
         "destination": "/manicure-a-domicilio-perto-de-mim.html"
       },
       {
+        "source": "/pedicure-perto-de-mim",
+        "destination": "/pedicure-perto-de-mim.html"
+      },
+      {
+        "source": "/unha-em-gel-perto-de-mim",
+        "destination": "/unha-em-gel-perto-de-mim.html"
+      },
+      {
+        "source": "/nail-designer-perto-de-mim",
+        "destination": "/nail-designer-perto-de-mim.html"
+      },
+      {
         "source": "/manicure-a-domicilio-petropolis",
         "destination": "/manicure-a-domicilio-petropolis.html"
       },
