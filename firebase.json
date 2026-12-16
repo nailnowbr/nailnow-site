@@ -26,6 +26,10 @@
         "destination": "/politica-de-privacidade.html"
       },
       {
+        "source": "/app",
+        "destination": "/app.html"
+      },
+      {
         "source": "/app-cliente",
         "destination": "/app-cliente.html"
       },
