@@ -1537,8 +1537,8 @@
         /* ───── Gisou-style full-bleed hero (dez/2026) ───── */
         .nn-home .nn-hero.nn-hero--gisou{
           background:
-            linear-gradient(90deg,rgba(255,250,246,0.78) 0%,rgba(255,250,246,0.55) 40%,rgba(255,250,246,0.08) 65%,rgba(255,250,246,0) 85%),
-            url('assets/hero-home.webp') center/cover no-repeat;
+            linear-gradient(90deg,rgba(255,250,246,0) 0%,rgba(255,250,246,0.08) 35%,rgba(255,250,246,0.55) 60%,rgba(255,250,246,0.78) 100%),
+            url('assets/hero-home.webp') center left/cover no-repeat;
           min-height:min(720px,88vh);
           position:relative;
           padding:0;
@@ -1547,7 +1547,7 @@
         .nn-home .nn-hero.nn-hero--gisou::after{display:none}
         .nn-home .nn-hero.nn-hero--gisou .nn-wrap{
           position:relative;z-index:2;
-          display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+          display:flex;flex-direction:column;justify-content:center;align-items:flex-end;
           min-height:min(720px,88vh);
           grid-template-columns:none;
           gap:0;
@@ -1783,8 +1783,9 @@
         .nn-home .nn-stat .nn-lbl{font-size:.92rem;color:var(--nn-ink-soft);font-weight:500;letter-spacing:.01em;line-height:1.4}
 
         /* refined reviews, sem avatar, com aspas decorativas */
-        .nn-home .nn-review{position:relative;padding:42px 26px 26px}
-        .nn-home .nn-review::before{content:"\201C";position:absolute;top:-2px;left:22px;font-family:'Playfair Display',serif;font-size:5rem;line-height:1;color:var(--nn-pink-soft);font-weight:700;pointer-events:none}
+        .nn-home .nn-review{position:relative;padding:62px 26px 26px;isolation:isolate}
+        .nn-home .nn-review::before{content:"\201C";position:absolute;top:4px;left:22px;z-index:0;font-family:'Playfair Display',serif;font-size:3.6rem;line-height:1;color:var(--nn-pink-soft);font-weight:700;pointer-events:none}
+        .nn-home .nn-review .nn-stars{position:relative;z-index:1}
         .nn-home .nn-review .nn-byline{font-size:.84rem;color:var(--nn-ink-soft);margin-top:6px;line-height:1.5}
         .nn-home .nn-review .nn-byline b{color:var(--nn-ink);font-weight:600}
 
@@ -1918,7 +1919,8 @@
         .nn-home .nn-step h3{font-size:.98rem;margin-bottom:4px}
         .nn-home .nn-step p{font-size:.86rem}
         .nn-home .nn-reviews{gap:14px;margin-bottom:28px}
-        .nn-home .nn-review{padding:20px}
+        .nn-home .nn-review{padding:52px 20px 20px}
+        .nn-home .nn-review::before{font-size:3rem;top:6px;left:18px}
         .nn-home .nn-review p{font-size:.88rem;margin-bottom:12px}
         .nn-home .nn-verified-strip{padding:24px 26px}
         .nn-home .nn-verified-strip h3{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:4px}
@@ -2012,7 +2014,7 @@
             <div class="nn-moment__grid">
               <div class="nn-moment__copy">
                 <span class="nn-eyebrow">Como é por dentro</span>
-                <h2 class="nn-moment__title">Uma pausa só sua, <em>na sua casa</em>.</h2>
+                <h2 class="nn-moment__title">Uma pausa só sua,<br><em>na sua casa</em>.</h2>
                 <p class="nn-moment__sub">Você escolhe o dia e o horário no app. A manicure chega com tudo pronto, materiais de uso individual, e cuida como em um estúdio — só que no seu sofá.</p>
                 <a class="nn-hero-ig" href="https://www.instagram.com/nailnow/" target="_blank" rel="noopener" aria-label="Siga a NailNow no Instagram">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.5.01-4.74.07-1.14.05-1.76.24-2.17.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.35 1.03-.4 2.17-.06 1.24-.07 1.59-.07 4.74s.01 3.5.07 4.74c.05 1.14.24 1.76.4 2.17.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.35 2.17.4 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c1.14-.05 1.76-.24 2.17-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.35-1.03.4-2.17.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.05-1.14-.24-1.76-.4-2.17a3.6 3.6 0 00-.88-1.35 3.6 3.6 0 00-1.35-.88c-.41-.16-1.03-.35-2.17-.4-1.24-.06-1.59-.07-4.74-.07zm0 2.76a5.46 5.46 0 110 10.92 5.46 5.46 0 010-10.92zm0 9a3.54 3.54 0 100-7.08 3.54 3.54 0 000 7.08zm6.95-9.22a1.27 1.27 0 11-2.55 0 1.27 1.27 0 012.55 0z"/></svg>
