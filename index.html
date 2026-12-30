@@ -1729,6 +1729,17 @@
         .nn-home .nn-step p{font-size:.92rem;color:var(--nn-ink-soft)}
 
         /* ───── How (screens variant): mockups das telas do app ───── */
+        .nn-home .nn-how--screens .nn-section-head{margin-bottom:clamp(48px,6vw,88px);max-width:720px}
+        .nn-home .nn-how--screens .nn-section-head h2{
+          font-family:'Playfair Display',serif;font-weight:600;
+          font-size:clamp(2.1rem,3.6vw,3.2rem);
+          line-height:1.1;margin-top:12px;letter-spacing:-.01em;
+        }
+        .nn-home .nn-how--screens .nn-section-head .nn-tag{font-size:.78rem;font-weight:600}
+        @media (max-width:640px){
+          .nn-home .nn-how--screens .nn-section-head{margin-bottom:48px}
+          .nn-home .nn-how--screens .nn-section-head h2{font-size:clamp(1.8rem,7vw,2.3rem)}
+        }
         .nn-home .nn-how--screens .nn-steps{
           grid-template-columns:repeat(3,1fr);
           gap:clamp(14px,1.8vw,36px);
