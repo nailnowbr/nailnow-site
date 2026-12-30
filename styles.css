@@ -42334,6 +42334,10 @@ main {
   padding: clamp(3rem, 6vw, 4.5rem) clamp(1.5rem, 6vw, 3.75rem);
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
+.site-footer p,
+.site-footer li {
+  color: rgba(255, 255, 255, 0.75);
+}
 
 .footer-inner {
   max-width: var(--max-width);
@@ -44376,7 +44380,7 @@ body.portal .request-toolbar {
 .nn-topbar .nn-tb-btn{font-size:clamp(.92rem,1vw,1.02rem);font-weight:600;padding:12px 20px;border-radius:14px;white-space:nowrap;transition:border-color .15s ease,color .15s ease,background .15s ease;text-decoration:none;display:inline-block;line-height:1.2}
 .nn-topbar .nn-tb-btn.is-ghost{color:var(--nn-tb-mauve);border:1.4px solid var(--nn-tb-line);background:#fff}
 .nn-topbar .nn-tb-btn.is-ghost:hover{border-color:var(--nn-tb-pink);color:var(--nn-tb-pink)}
-.nn-topbar .nn-tb-btn.is-solid{background:var(--nn-tb-pink);color:#fff;border:1.4px solid var(--nn-tb-pink)}
+.nn-topbar .nn-tb-btn.is-solid{background:#D81B60;color:#fff;border:1.4px solid #D81B60;font-weight:700}
 .nn-topbar .nn-tb-btn.is-solid:hover{background:var(--nn-tb-pink-strong);border-color:var(--nn-tb-pink-strong)}
 .nn-topbar .nn-tb-socials{display:flex;align-items:center;gap:13px;padding-left:15px;border-left:1px solid var(--nn-tb-line)}
 .nn-topbar .nn-tb-socials a{color:var(--nn-tb-mauve);display:flex;transition:color .15s ease}
