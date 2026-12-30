@@ -1536,9 +1536,13 @@
 
         /* ───── Gisou-style full-bleed hero (dez/2026) ───── */
         .nn-home .nn-hero.nn-hero--gisou{
-          background:
-            linear-gradient(90deg,rgba(255,250,246,0) 0%,rgba(255,250,246,0.08) 35%,rgba(255,250,246,0.55) 60%,rgba(255,250,246,0.78) 100%),
-            url('assets/hero-home.webp') center left/cover no-repeat;
+          background-color:#F5EFE7;
+          background-image:
+            linear-gradient(90deg,rgba(245,239,231,0) 42%,rgba(245,239,231,0.55) 56%,rgba(245,239,231,0.92) 66%,rgba(245,239,231,1) 74%,rgba(245,239,231,1) 100%),
+            url('assets/hero-home.webp');
+          background-repeat:no-repeat,no-repeat;
+          background-position:center center,left center;
+          background-size:100% 100%,auto 100%;
           min-height:min(720px,88vh);
           position:relative;
           padding:0;
@@ -1551,29 +1555,33 @@
           min-height:min(720px,88vh);
           grid-template-columns:none;
           gap:0;
-          max-width:1200px;
-          margin:0 auto;
-          padding:clamp(56px,8vw,96px) clamp(20px,5vw,80px);
+          max-width:none;
+          margin:0;
+          padding:clamp(56px,8vw,96px) clamp(24px,4vw,88px) clamp(56px,8vw,96px) 0;
         }
         .nn-home .nn-hero.nn-hero--gisou .nn-wrap > div:first-child{
           max-width:500px;
           width:100%;
-          margin-right:clamp(0px,10vw,180px);
+          text-align:right;
         }
         .nn-home .nn-hero.nn-hero--gisou .nn-hero-media{display:none}
         .nn-home .nn-hero.nn-hero--gisou .nn-eyebrow{color:var(--nn-ink);opacity:.8}
         .nn-home .nn-hero.nn-hero--gisou .nn-headline{
           color:var(--nn-ink);
           max-width:14ch;
-          text-shadow:0 1px 20px rgba(255,250,246,.35);
+          margin-left:auto;margin-right:0;
+          text-shadow:0 1px 20px rgba(245,239,231,.5);
         }
         .nn-home .nn-hero.nn-hero--gisou .nn-sub{
           color:var(--nn-ink);
           max-width:38ch;
-          text-shadow:0 1px 14px rgba(255,250,246,.4);
+          margin-left:auto;margin-right:0;
+          text-shadow:0 1px 14px rgba(245,239,231,.5);
         }
-        .nn-home .nn-hero.nn-hero--gisou .nn-wa-fallback{display:inline-flex !important}
-        .nn-home .nn-hero.nn-hero--gisou .nn-partner-cta{border-top-color:rgba(129,77,104,.25)}
+        .nn-home .nn-hero.nn-hero--gisou .nn-wa-fallback{display:inline-flex !important;margin-left:auto}
+        .nn-home .nn-hero.nn-hero--gisou .nn-cta-row{justify-content:flex-end}
+        .nn-home .nn-hero.nn-hero--gisou .nn-app-row{justify-content:flex-end}
+        .nn-home .nn-hero.nn-hero--gisou .nn-partner-cta{border-top-color:rgba(129,77,104,.25);text-align:right}
         @media (max-width:820px){
           .nn-home .nn-hero.nn-hero--gisou{
             background:
