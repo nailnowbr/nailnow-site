@@ -541,7 +541,7 @@ function tpl(b) {
     <meta name="theme-color" content="#F45CA2" />
     <meta name="apple-mobile-web-app-title" content="NailNow" />
     <meta name="format-detection" content="telephone=no" />
-    <meta name="description" content="Manicure a domicílio ${emBairro}, ${b.cidade}, com profissional verificada. Pedicure, gel e alongamento em casa. 5,0 no Google (47 avaliações)." />
+    <meta name="description" content="Manicure a domicílio ${emBairro}, ${b.cidade}, com profissional verificada. Pedicure, gel e alongamento em casa. 5,0 no Google." />
     <meta name="keywords" content="manicure a domicilio ${b.bairro.toLowerCase()}, manicure em casa ${b.bairro.toLowerCase()} ${b.cidadeAbbr.toLowerCase()}, pedicure a domicilio ${b.bairro.toLowerCase()}, ${b.keywordsExtras}, manicure a domicilio ${b.cidade.toLowerCase()}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://nailnow.app/${b.slug}" />
@@ -555,7 +555,7 @@ function tpl(b) {
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content="Manicure a Domicílio ${b.prep === 'em' ? 'em' : b.prep} ${bairroTitle}, Hoje | NailNow" />
-    <meta property="og:description" content="Manicure a domicílio ${emBairro} com profissionais verificadas. Atendemos ${b.landmarksOg}. 5,0 no Google (47 avaliações), agende em minutos." />
+    <meta property="og:description" content="Manicure a domicílio ${emBairro} com profissionais verificadas. Atendemos ${b.landmarksOg}. 5,0 no Google, agende em minutos." />
     <meta property="og:url" content="https://nailnow.app/${b.slug}" />
     <meta property="og:image" content="https://nailnow.app/assets/nail1-og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -564,7 +564,7 @@ function tpl(b) {
     <meta property="og:image:alt" content="NailNow, manicure e pedicure a domicílio" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Manicure a Domicílio ${b.prep} ${bairroTitle}, Hoje | NailNow" />
-    <meta name="twitter:description" content="Manicure a domicílio ${emBairro} com profissionais verificadas. Atendemos ${b.landmarksOg}. 5,0 no Google (47 avaliações), agende em minutos." />
+    <meta name="twitter:description" content="Manicure a domicílio ${emBairro} com profissionais verificadas. Atendemos ${b.landmarksOg}. 5,0 no Google, agende em minutos." />
     <meta name="twitter:image" content="https://nailnow.app/assets/nail1-og.jpg" />
     <title>Manicure a Domicílio ${b.prep} ${bairroTitle}, Hoje | NailNow</title>
     <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-var-latin.woff2" crossorigin />
@@ -859,7 +859,7 @@ ${vizinhosHtml}
       <section class="nn-google-rating-section" aria-label="Avaliação Google" style="text-align:center;margin:40px auto 8px;padding:16px 20px;background:#fff9fc;border:1px solid #f6d5e7;border-radius:16px;max-width:640px;">
         <div style="display:inline-flex;align-items:center;gap:10px;font-family:'Inter',system-ui,sans-serif;font-size:1rem;color:#3B1E2A;">
           <span aria-hidden="true" style="color:#FFB800;font-size:1.1rem;letter-spacing:2px;">★★★★★</span>
-          <span><strong>5,0</strong> · <a href="https://www.google.com/search?q=NailNow+App+Manicure+a+Domic%C3%ADlio" target="_blank" rel="noopener" style="color:#1a73e8;text-decoration:none;font-weight:500;">47 avaliações no Google</a></span>
+          <span><strong>5,0</strong> · <a href="https://www.google.com/search?q=NailNow+App+Manicure+a+Domic%C3%ADlio" target="_blank" rel="noopener" style="color:#1a73e8;text-decoration:none;font-weight:500;">Avaliações no Google</a></span>
         </div>
       </section>
     </main>
