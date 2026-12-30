@@ -410,7 +410,7 @@ const renderAvailabilityServiceSummary = () => {
     checkbox.className = "availability-service__checkbox";
     checkbox.checked = selected;
     checkbox.dataset.serviceIndex = String(index);
-    checkbox.setAttribute("aria-label", `${service.name} — alternar disponibilidade`);
+    checkbox.setAttribute("aria-label", `${service.name}, alternar disponibilidade`);
 
     const toggleStatus = document.createElement("span");
     toggleStatus.className = "availability-service__toggle-label";
@@ -740,7 +740,7 @@ const renderAvailabilitySlots = () => {
     label.textContent = dayLabels || "Dias a combinar";
     const time = document.createElement("span");
     time.className = "availability-slots__time";
-    time.textContent = `${slot.start} – ${slot.end}`;
+    time.textContent = `${slot.start}, ${slot.end}`;
     const removeButton = document.createElement("button");
     removeButton.type = "button";
     removeButton.className = "availability-slots__remove";

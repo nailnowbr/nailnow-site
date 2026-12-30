@@ -92,7 +92,7 @@ const bairros = [
     uf: 'SP',
     geoRegion: 'BR-SP',
     geo: '-23.5445;-46.6420',
-    demandaContext: 'República é uma região central de SP com grande potencial de demanda corporativa (escritórios e coworkings) e residencial. Hoje não temos manicures cadastradas ali — quem chegar primeiro atende toda a região central.',
+    demandaContext: 'República é uma região central de SP com grande potencial de demanda corporativa (escritórios e coworkings) e residencial. Hoje não temos manicures cadastradas ali, quem chegar primeiro atende toda a região central.',
     proximos: 'Sé, Consolação, Vila Buarque, Santa Cecília, Higienópolis, Bela Vista, Centro',
     salarioMin: 70, salarioMax: 250,
     zonaBusca: 'centro de São Paulo',
@@ -142,7 +142,7 @@ function tpl(b) {
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="NailNow — manicure e pedicure a domicílio" />
+    <meta property="og:image:alt" content="NailNow, manicure e pedicure a domicílio" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Trabalhar como Manicure em ${b.bairro}, ${b.cidade} | NailNow" />
     <meta name="twitter:description" content="Cadastre-se na NailNow como manicure em ${b.bairro} (${b.cidade}). Agenda flexível, pagamento digital, atendimento a domicílio na região." />
@@ -180,7 +180,7 @@ function tpl(b) {
       {
         "@context": "https://schema.org",
         "@type": "JobPosting",
-        "title": "Manicure a domicílio em ${b.bairro} (${b.cidade}) — autônoma / parceira NailNow",
+        "title": "Manicure a domicílio em ${b.bairro} (${b.cidade}), autônoma / parceira NailNow",
         "description": "<p>A NailNow busca manicures autônomas em ${b.bairro}, ${b.cidade} (${b.uf}), para atendimento a domicílio pela plataforma. ${b.demandaContext} Você monta sua agenda, define seus horários e serviços, e recebe pagamento digital com split automático direto na sua conta.</p><p><strong>Requisitos:</strong> experiência com manicure/pedicure, materiais próprios, celular com internet, disponibilidade para atendimento a domicílio.</p><p><strong>Como funciona:</strong> cadastro rápido pelo site, envio de portfólio e documentos, aprovação e onboarding pela equipe NailNow.</p>",
         "identifier": { "@type": "PropertyValue", "name": "NailNow", "value": "nailnow-manicure-${b.bairroSlug}" },
         "datePosted": "2026-07-12",
@@ -293,7 +293,7 @@ function tpl(b) {
           <div>
             <span class="eyebrow">Vaga · Manicure autônoma · ${b.bairro}, ${b.cidade}</span>
             <h1>Trabalhar como manicure em ${b.bairro} (${b.cidade})</h1>
-            <p>${b.demandaContext} A NailNow é gratuita pra você se cadastrar e não tem taxa mensal — o repasse é <strong>direto na sua conta, com split automático</strong>. Ganho por atendimento fica entre R$ ${b.salarioMin} e R$ ${b.salarioMax} dependendo do serviço.</p>
+            <p>${b.demandaContext} A NailNow é gratuita pra você se cadastrar e não tem taxa mensal, o repasse é <strong>direto na sua conta, com split automático</strong>. Ganho por atendimento fica entre R$ ${b.salarioMin} e R$ ${b.salarioMax} dependendo do serviço.</p>
             <p>Você define seus horários, seu raio de atendimento e seus serviços (manicure, pedicure, gel, blindagem, alongamento). A gente cuida da divulgação, do agendamento e da cobrança. Sem exclusividade.</p>
             <div class="local-links">
               <a href="/app-profissional">Fazer cadastro grátis</a>
@@ -307,7 +307,7 @@ function tpl(b) {
             <ul class="local-highlights">
               <li><strong>Demanda validada</strong>: clientes reais buscando manicure ali.</li>
               <li><strong>Baixa concorrência</strong>: poucas ou nenhuma manicure NailNow no bairro hoje.</li>
-              <li>Agenda 100% flexível — você escolhe dias e horários.</li>
+              <li>Agenda 100% flexível, você escolhe dias e horários.</li>
               <li>Pagamento digital com split automático via app.</li>
               <li>Sem taxa mensal, sem exclusividade.</li>
             </ul>
@@ -340,11 +340,11 @@ function tpl(b) {
       <section class="local-section">
         <h2>Bairros próximos que você pode atender</h2>
         <p>Definindo raio de 5–8 km a partir de ${b.bairro}, sua área de atendimento cobre também:</p>
-        <p><strong>${b.proximos}</strong> — todos na ${b.zonaBusca}.</p>
+        <p><strong>${b.proximos}</strong>, todos na ${b.zonaBusca}.</p>
       </section>
 
       <section class="local-faq">
-        <h2>Perguntas frequentes — manicure NailNow em ${b.bairro}</h2>
+        <h2>Perguntas frequentes, manicure NailNow em ${b.bairro}</h2>
         <div class="local-faq__grid">
           <article class="local-faq-item">
             <h3>Tem cliente pedindo em ${b.bairro}?</h3>

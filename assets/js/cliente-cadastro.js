@@ -7,7 +7,7 @@
  * endpoint usado pelo cadastro público em /cadastro), que cria o usuário
  * no Firebase Auth (senha hasheada) e grava o perfil na coleção `clientes`
  * do projeto correto. Antes gravávamos direto no Firestore com senha em
- * texto puro num projeto separado — não fazer isso de novo.
+ * texto puro num projeto separado, não fazer isso de novo.
  */
 
 const FN_ENDPOINTS = [

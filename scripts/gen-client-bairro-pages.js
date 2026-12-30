@@ -851,7 +851,7 @@ ${vizinhosHtml}
         <div>
           <span class="eyebrow">Próximo passo</span>
           <h2>Agende sua manicure a domicílio ${emBairro}</h2>
-          <p>Encontre manicures verificadas com agenda real pra sua rotina — atendimento no seu endereço.</p>
+          <p>Encontre manicures verificadas com agenda real pra sua rotina, atendimento no seu endereço.</p>
         </div>
         <a href="/app-cliente" class="btn">Começar agendamento</a>
       </section>

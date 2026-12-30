@@ -262,7 +262,7 @@ export const onProfessionalRequestChange = onDocumentWritten(
     }
 
     if (previousStatus && previousStatus === appointment.status) {
-      console.log('[mail] Atualização ignorada — status não mudou', appointment.status);
+      console.log('[mail] Atualização ignorada, status não mudou', appointment.status);
       return;
     }
 

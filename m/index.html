@@ -40,7 +40,7 @@
       .brand-name { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; letter-spacing: 3px; color: #F45CA2; font-weight: 400; }
       .brand-tag { font-size: 8px; letter-spacing: 2px; color: #c98aa8; }
 
-      /* Botão principal — sempre visível no topo */
+      /* Botão principal, sempre visível no topo */
       .top-cta-wrap { margin-bottom: 20px; }
 
       .card {
@@ -278,7 +278,7 @@
         </div>
       </div>
 
-      <!-- Botão principal — sempre visível, aparece antes do perfil carregar -->
+      <!-- Botão principal, sempre visível, aparece antes do perfil carregar -->
       <div class="top-cta-wrap">
         <button class="cta" id="topOpenBtn">📲 Abrir no app NailNow</button>
         <button class="share-insta-btn" id="copyLinkBtn">🔗 Copiar link</button>
@@ -383,7 +383,7 @@
 
           if (platform === 'ios') {
             // iOS: só tenta o deep link. O Safari exibe "Abrir no NailNow?" nativamente.
-            // Sem timer — a página fica visível durante o diálogo do sistema.
+            // Sem timer, a página fica visível durante o diálogo do sistema.
             window.location.href = 'nailnow://m/' + slug;
             return;
           }
@@ -409,7 +409,7 @@
           window.location.href = 'nailnow://m/' + slug;
         }
 
-        // Botão do topo — sempre visível
+        // Botão do topo, sempre visível
         el('topOpenBtn').addEventListener('click', function () {
           tryOpenApp();
         });
@@ -449,7 +449,7 @@
             el('content').classList.remove('hidden');
 
             var fullName = (p.firstName || '') + (p.lastName ? ' ' + p.lastName : '');
-            document.title = fullName + ' — NailNow';
+            document.title = fullName + ', NailNow';
             el('name').textContent = fullName;
 
             if (p.pictureURL) {

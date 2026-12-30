@@ -1526,7 +1526,7 @@ const renderProfessionalResults = (items = []) => {
     if (selectedProfessional && selectedProfessional.id === professional.id) {
       servicesHint.textContent = "Confira os serviços e finalize sua solicitação ao lado.";
     } else if (professional.isOutsideCoverage) {
-      servicesHint.textContent = "Fora do raio informado pela manicure — confirme a disponibilidade ao selecionar.";
+      servicesHint.textContent = "Fora do raio informado pela manicure, confirme a disponibilidade ao selecionar.";
     } else if (hasMatchingService) {
       servicesHint.textContent = "Oferece o serviço escolhido.";
     } else if (professional.servicos && professional.servicos.length) {
@@ -1653,7 +1653,7 @@ const populateRequestForm = (professional) => {
     field.hidden = false;
   });
 
-  const areaLabel = professional.area ? ` — ${professional.area}` : "";
+  const areaLabel = professional.area ? `, ${professional.area}` : "";
   requestProfessionalInput.value = `${getPublicProfessionalLabel(professional)}${areaLabel}`;
 
   if (requestServiceSelect) {
@@ -1674,7 +1674,7 @@ const populateRequestForm = (professional) => {
         option.value = service.id || `service-${index}`;
         const priceLabel =
           service.priceLabel || (typeof service.price === "number" ? formatCurrency(service.price) : "Sob consulta");
-        option.textContent = `${service.name} — ${priceLabel}`;
+        option.textContent = `${service.name}, ${priceLabel}`;
         option.dataset.serviceIndex = String(index);
         requestServiceSelect.appendChild(option);
       });
