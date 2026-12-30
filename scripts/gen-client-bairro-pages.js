@@ -746,7 +746,7 @@ function tpl(b) {
             <span class="eyebrow">${b.bairro} · ${b.cidade} · ${b.uf}</span>
             <h1>Manicure a Domicílio ${b.prep} ${b.bairro}, ${b.cidade}</h1>
             <p>Agende manicure, pedicure, esmaltação em gel e alongamento a domicílio ${emBairro} com profissionais verificadas pela NailNow. Atendimento no seu endereço na ${b.landmarksOg}, em casa, no trabalho, no hotel ou em eventos.</p>
-            <p>Chega de perder tempo no trânsito da região pra cuidar das unhas. A NailNow conecta você a manicures que atendem ${emBairro} e proximidades, com disponibilidade real de agenda, cobrança digital transparente e agendamento em minutos pelo app.</p>
+            <p>Sem precisar sair de casa nem enfrentar trânsito. A NailNow conecta você a manicures que atendem ${emBairro} e região, com agenda real e agendamento em minutos pelo app.</p>
             <div class="local-links">
               <a href="/app-cliente">Agendar manicure ${emBairro}</a>
               <a href="/servicos">Ver todos os serviços</a>
@@ -776,7 +776,7 @@ function tpl(b) {
           </article>
           <article class="local-card">
             <h3>Esmaltação em gel e blindagem</h3>
-            <p>Acabamento durável para semanas sem retoque. Perfeito para quem tem agenda cheia ${emBairro}, próximo ${b.landmarksShort.startsWith('a') ? 'à ' : 'ao '}${b.landmarksShort.replace(/^(a |o )/, '')} e região.</p>
+            <p>Acabamento que dura semanas sem retoque. Bom pra quem tem agenda apertada ${emBairro}, próximo ${b.landmarksShort.startsWith('a') ? 'à ' : 'ao '}${b.landmarksShort.replace(/^(a |o )/, '')} e região.</p>
           </article>
           <article class="local-card">
             <h3>Alongamento e nail art</h3>
@@ -803,7 +803,7 @@ ${vizinhosHtml}
         <div class="local-section__grid">
           <article class="local-card">
             <h3>Tempo é o mais valioso na região</h3>
-            <p>Trânsito e agenda apertada fazem do atendimento a domicílio a solução natural pra rotina ${emBairro}. A NailNow leva a profissional certa até você.</p>
+            <p>Com trânsito e agenda apertada, atender em casa faz mais sentido. A NailNow leva a profissional até você ${emBairro}.</p>
           </article>
           <article class="local-card">
             <h3>Profissionais verificadas</h3>
@@ -851,7 +851,7 @@ ${vizinhosHtml}
         <div>
           <span class="eyebrow">Próximo passo</span>
           <h2>Agende sua manicure a domicílio ${emBairro}</h2>
-          <p>Use a NailNow para encontrar profissionais parceiras com disponibilidade real, atendimento no endereço informado e experiência pensada para sua rotina.</p>
+          <p>Encontre manicures verificadas com agenda real pra sua rotina — atendimento no seu endereço.</p>
         </div>
         <a href="/app-cliente" class="btn">Começar agendamento</a>
       </section>
