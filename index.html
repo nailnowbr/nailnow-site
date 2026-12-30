@@ -1568,10 +1568,13 @@
         .nn-home .nn-hero.nn-hero--gisou .nn-eyebrow{color:var(--nn-ink);opacity:.8}
         .nn-home .nn-hero.nn-hero--gisou .nn-headline{
           color:var(--nn-ink);
-          max-width:14ch;
+          max-width:none;
           margin-left:0;margin-right:auto;
+          font-size:clamp(1.9rem,3.2vw,2.8rem);
+          line-height:1.1;
           text-shadow:0 1px 20px rgba(245,239,231,.5);
         }
+        .nn-home .nn-hero.nn-hero--gisou .nn-wrap > div:first-child{max-width:560px}
         .nn-home .nn-hero.nn-hero--gisou .nn-sub{
           color:var(--nn-ink);
           max-width:38ch;
