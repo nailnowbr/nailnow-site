@@ -110,6 +110,10 @@
         "destination": "/manicure-a-domicilio-brooklin.html"
       },
       {
+        "source": "/manicure-a-domicilio-campo-belo",
+        "destination": "/manicure-a-domicilio-campo-belo.html"
+      },
+      {
         "source": "/manicure-a-domicilio-cidade-baixa",
         "destination": "/manicure-a-domicilio-cidade-baixa.html"
       },
@@ -122,6 +126,10 @@
         "destination": "/manicure-a-domicilio-higienopolis.html"
       },
       {
+        "source": "/manicure-a-domicilio-independencia",
+        "destination": "/manicure-a-domicilio-independencia.html"
+      },
+      {
         "source": "/manicure-a-domicilio-ipanema",
         "destination": "/manicure-a-domicilio-ipanema.html"
       },
@@ -130,8 +138,16 @@
         "destination": "/manicure-a-domicilio-itaim-bibi.html"
       },
       {
+        "source": "/manicure-a-domicilio-jardim-botanico",
+        "destination": "/manicure-a-domicilio-jardim-botanico.html"
+      },
+      {
         "source": "/manicure-a-domicilio-jardim-lindoia",
         "destination": "/manicure-a-domicilio-jardim-lindoia.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-jardim-paulista",
+        "destination": "/manicure-a-domicilio-jardim-paulista.html"
       },
       {
         "source": "/manicure-a-domicilio-jardins",
@@ -194,10 +210,6 @@
         "destination": "/manicure-a-domicilio-restinga.html"
       },
       {
-        "source": "/manicure-a-domicilio-rio-de-janeiro",
-        "destination": "/manicure-a-domicilio-rio-de-janeiro.html"
-      },
-      {
         "source": "/manicure-a-domicilio-rubem-berta",
         "destination": "/manicure-a-domicilio-rubem-berta.html"
       },
@@ -222,8 +234,72 @@
         "destination": "/manicure-a-domicilio-vila-mariana.html"
       },
       {
+        "source": "/manicure-a-domicilio-vila-nova-conceicao",
+        "destination": "/manicure-a-domicilio-vila-nova-conceicao.html"
+      },
+      {
         "source": "/manicure-a-domicilio-vila-olimpia",
         "destination": "/manicure-a-domicilio-vila-olimpia.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-tres-figueiras",
+        "destination": "/manicure-a-domicilio-tres-figueiras.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-mont-serrat",
+        "destination": "/manicure-a-domicilio-mont-serrat.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-chacara-das-pedras",
+        "destination": "/manicure-a-domicilio-chacara-das-pedras.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-praia-de-belas",
+        "destination": "/manicure-a-domicilio-praia-de-belas.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-partenon",
+        "destination": "/manicure-a-domicilio-partenon.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-tristeza",
+        "destination": "/manicure-a-domicilio-tristeza.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-jardim-europa",
+        "destination": "/manicure-a-domicilio-jardim-europa.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-paraiso",
+        "destination": "/manicure-a-domicilio-paraiso.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-consolacao",
+        "destination": "/manicure-a-domicilio-consolacao.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-pompeia",
+        "destination": "/manicure-a-domicilio-pompeia.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-sumare",
+        "destination": "/manicure-a-domicilio-sumare.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-vila-leopoldina",
+        "destination": "/manicure-a-domicilio-vila-leopoldina.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-butanta",
+        "destination": "/manicure-a-domicilio-butanta.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-tatuape",
+        "destination": "/manicure-a-domicilio-tatuape.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-lapa",
+        "destination": "/manicure-a-domicilio-lapa.html"
       },
       {
         "source": "/manicures",

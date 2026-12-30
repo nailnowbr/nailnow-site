@@ -401,7 +401,7 @@ function tpl(b) {
           <a href="/manicure-a-domicilio-porto-alegre">Porto Alegre</a>
         </div>
       </div>
-      <p class="footer-copy">© NailNow 2026. Todos os direitos reservados. NAILNOW SERVICOS DIGITAIS LTDA</p>
+      <p class="footer-copy">© NailNow 2027. Todos os direitos reservados. NAILNOW SERVICOS DIGITAIS LTDA</p>
     </footer>
   </body>
 </html>
