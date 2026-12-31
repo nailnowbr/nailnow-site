@@ -1638,7 +1638,7 @@
         }
 
         /* ───── Moment section (foto antiga + badge + IG, movida do hero) ───── */
-        .nn-home .nn-moment{padding:clamp(72px,10vw,140px) 0 72px;background:#F5EFE7;width:100%}
+        .nn-home .nn-moment{padding:40px 0 72px;background:#F5EFE7;width:100%}
         .nn-home .nn-moment .nn-wrap{padding:0 clamp(20px,3.5vw,56px)}
         .nn-home .nn-moment__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start;max-width:1100px;margin:0 auto}
         .nn-home .nn-moment__copy{padding-top:clamp(28px,3.5vw,64px)}
@@ -1742,9 +1742,10 @@
         /* ───── How (screens variant): mockups das telas do app ───── */
         .nn-home .nn-how--screens .nn-section-head{margin-bottom:clamp(48px,6vw,88px);max-width:none}
         .nn-home .nn-how--screens .nn-section-head h2{
-          font-family:'Playfair Display',serif;font-weight:600;
-          font-size:clamp(1.5rem,2.8vw,2.6rem);
-          line-height:1.1;margin-top:12px;letter-spacing:-.01em;
+          font-family:'Inter',system-ui,sans-serif;font-weight:800;
+          font-size:clamp(1.2rem,2.2vw,1.9rem);
+          line-height:1.15;margin-top:12px;letter-spacing:.02em;
+          text-transform:uppercase;
           white-space:nowrap;
         }
         .nn-home .nn-how--screens .nn-section-head .nn-tag{font-size:.78rem;font-weight:600}
@@ -1873,7 +1874,7 @@
         .nn-home .nn-areas{padding:64px 0;background:#fff;width:100%}
         .nn-home .nn-areas-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;max-width:1200px;margin:clamp(40px,5vw,72px) auto 0;align-items:start}
         .nn-home .nn-areas-col{min-width:0}
-        .nn-home .nn-areas-col-title{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(1.35rem,2vw,1.75rem);color:var(--nn-ink);text-align:center;margin:0 0 18px;line-height:1.2}
+        .nn-home .nn-areas-col-title{font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:clamp(1rem,1.4vw,1.2rem);color:var(--nn-ink);text-align:center;margin:0 0 18px;line-height:1.2;text-transform:uppercase;letter-spacing:.06em}
         .nn-home .nn-areas-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0}
         .nn-home .nn-area-chip{background:var(--nn-bg);border:1px solid var(--nn-line);color:var(--nn-mauve);padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:500;display:inline-block}
         .nn-home a.nn-area-chip{text-decoration:none;transition:background .2s ease,transform .15s ease,box-shadow .2s ease,border-color .2s ease}
@@ -2034,15 +2035,16 @@
 
         /* ───── Compacto final, overrides por último pra garantir cascade ───── */
         .nn-home .nn-stats{padding:28px 0}
-        .nn-home .nn-how{padding:84px 0 32px}
+        .nn-home .nn-how{padding:84px 0 clamp(80px,10vw,140px)}
         .nn-home .nn-proof{padding:40px 0 56px}
         .nn-home .nn-areas{padding:40px 0}
         .nn-home .nn-ig{padding:40px 0 56px}
         .nn-home .nn-section-head{margin:0 auto 24px;max-width:560px}
         .nn-home .nn-section-head h2{
-          font-family:'Playfair Display',serif;font-weight:500;color:var(--nn-ink);
-          font-size:clamp(1.3rem,2vw,1.8rem);
-          margin-top:4px;line-height:1.15;letter-spacing:-.005em;
+          font-family:'Inter',system-ui,sans-serif;font-weight:800;color:var(--nn-ink);
+          font-size:clamp(1.2rem,2vw,1.8rem);
+          margin-top:4px;line-height:1.15;letter-spacing:.02em;
+          text-transform:uppercase;
         }
         .nn-home .nn-section-head .nn-tag{font-size:.68rem;letter-spacing:.14em}
         .nn-home .nn-steps{gap:14px}
