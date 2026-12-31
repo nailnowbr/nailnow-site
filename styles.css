@@ -59,11 +59,17 @@ h4 {
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--text-main);
+  text-wrap: balance;
 }
 
 p {
   margin: 0 0 1.25rem;
   color: var(--text-muted);
+  text-wrap: pretty;
+}
+
+li {
+  text-wrap: pretty;
 }
 
 a:focus-visible,
