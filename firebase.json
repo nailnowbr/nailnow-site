@@ -302,6 +302,70 @@
         "destination": "/manicure-a-domicilio-lapa.html"
       },
       {
+        "source": "/manicure-a-domicilio-centro-poa",
+        "destination": "/manicure-a-domicilio-centro-poa.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-higienopolis-poa",
+        "destination": "/manicure-a-domicilio-higienopolis-poa.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-rio-branco",
+        "destination": "/manicure-a-domicilio-rio-branco.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-santana",
+        "destination": "/manicure-a-domicilio-santana.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-canoas",
+        "destination": "/manicure-a-domicilio-canoas.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-alvorada",
+        "destination": "/manicure-a-domicilio-alvorada.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-viamao",
+        "destination": "/manicure-a-domicilio-viamao.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-gravatai",
+        "destination": "/manicure-a-domicilio-gravatai.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-cachoeirinha",
+        "destination": "/manicure-a-domicilio-cachoeirinha.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-ibirapuera",
+        "destination": "/manicure-a-domicilio-ibirapuera.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-bela-vista-sp",
+        "destination": "/manicure-a-domicilio-bela-vista-sp.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-guarulhos",
+        "destination": "/manicure-a-domicilio-guarulhos.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-osasco",
+        "destination": "/manicure-a-domicilio-osasco.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-santo-andre",
+        "destination": "/manicure-a-domicilio-santo-andre.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-sao-bernardo-do-campo",
+        "destination": "/manicure-a-domicilio-sao-bernardo-do-campo.html"
+      },
+      {
+        "source": "/manicure-a-domicilio-sao-caetano-do-sul",
+        "destination": "/manicure-a-domicilio-sao-caetano-do-sul.html"
+      },
+      {
         "source": "/manicures",
         "destination": "/manicures.html"
       },
