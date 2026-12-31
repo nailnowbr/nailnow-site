@@ -36,6 +36,8 @@ const bairros = [
       ['cidade-baixa', 'Cidade Baixa'],
       ['passo-dareia', "Passo d'Areia"],
       ['petropolis', 'Petrópolis'],
+      ['centro-poa', 'Centro (POA)'],
+      ['rio-branco', 'Rio Branco'],
     ],
   },
   {
@@ -61,6 +63,8 @@ const bairros = [
       ['moinhos-de-vento', 'Moinhos de Vento'],
       ['ipanema', 'Ipanema (POA)'],
       ['bom-fim', 'Bom Fim'],
+      ['santana', 'Santana'],
+      ['canoas', 'Canoas'],
     ],
   },
   {
@@ -86,6 +90,7 @@ const bairros = [
       ['jardins', 'Jardins'],
       ['brooklin', 'Brooklin'],
       ['morumbi', 'Morumbi'],
+      ['ibirapuera', 'Ibirapuera'],
     ],
   },
   {
@@ -111,6 +116,9 @@ const bairros = [
       ['morumbi', 'Morumbi'],
       ['vila-mariana', 'Vila Mariana'],
       ['itaim-bibi', 'Itaim Bibi'],
+      ['ibirapuera', 'Ibirapuera'],
+      ['sao-bernardo-do-campo', 'São Bernardo do Campo'],
+      ['santo-andre', 'Santo André'],
     ],
   },
   {
@@ -136,6 +144,8 @@ const bairros = [
       ['higienopolis', 'Higienópolis'],
       ['perdizes', 'Perdizes'],
       ['itaim-bibi', 'Itaim Bibi'],
+      ['ibirapuera', 'Ibirapuera'],
+      ['bela-vista-sp', 'Bela Vista (SP)'],
     ],
   },
   // ---- Lote 2 (29/12/2026): 6 POA + 9 SP restantes ----
@@ -162,6 +172,7 @@ const bairros = [
       ['petropolis', 'Petrópolis'],
       ['moinhos-de-vento', 'Moinhos de Vento'],
       ['auxiliadora', 'Auxiliadora'],
+      ['higienopolis-poa', 'Higienópolis (POA)'],
     ],
   },
   {
@@ -187,6 +198,9 @@ const bairros = [
       ['independencia', 'Independência'],
       ['petropolis', 'Petrópolis'],
       ['tres-figueiras', 'Três Figueiras'],
+      ['higienopolis-poa', 'Higienópolis (POA)'],
+      ['rio-branco', 'Rio Branco'],
+      ['canoas', 'Canoas'],
     ],
   },
   {
@@ -212,6 +226,8 @@ const bairros = [
       ['jardim-lindoia', 'Jardim Lindóia'],
       ['moinhos-de-vento', 'Moinhos de Vento'],
       ['auxiliadora', 'Auxiliadora'],
+      ['higienopolis-poa', 'Higienópolis (POA)'],
+      ['canoas', 'Canoas'],
     ],
   },
   {
@@ -237,6 +253,8 @@ const bairros = [
       ['moinhos-de-vento', 'Moinhos de Vento'],
       ['auxiliadora', 'Auxiliadora'],
       ['bom-fim', 'Bom Fim'],
+      ['centro-poa', 'Centro (POA)'],
+      ['santana', 'Santana'],
     ],
   },
   {
@@ -262,6 +280,9 @@ const bairros = [
       ['cristo-redentor', 'Cristo Redentor'],
       ['cidade-baixa', 'Cidade Baixa'],
       ['bom-fim', 'Bom Fim'],
+      ['santana', 'Santana'],
+      ['alvorada', 'Alvorada'],
+      ['viamao', 'Viamão'],
     ],
   },
   {
@@ -287,6 +308,7 @@ const bairros = [
       ['restinga', 'Restinga'],
       ['cidade-baixa', 'Cidade Baixa'],
       ['bom-fim', 'Bom Fim'],
+      ['santana', 'Santana'],
     ],
   },
   {
@@ -337,6 +359,8 @@ const bairros = [
       ['pinheiros', 'Pinheiros'],
       ['higienopolis', 'Higienópolis'],
       ['itaim-bibi', 'Itaim Bibi'],
+      ['ibirapuera', 'Ibirapuera'],
+      ['bela-vista-sp', 'Bela Vista (SP)'],
     ],
   },
   {
@@ -362,6 +386,7 @@ const bairros = [
       ['pinheiros', 'Pinheiros'],
       ['vila-madalena', 'Vila Madalena'],
       ['perdizes', 'Perdizes'],
+      ['bela-vista-sp', 'Bela Vista (SP)'],
     ],
   },
   {
@@ -387,6 +412,8 @@ const bairros = [
       ['alto-de-pinheiros', 'Alto de Pinheiros'],
       ['higienopolis', 'Higienópolis'],
       ['vila-leopoldina', 'Vila Leopoldina'],
+      ['guarulhos', 'Guarulhos'],
+      ['osasco', 'Osasco'],
     ],
   },
   {
@@ -412,6 +439,7 @@ const bairros = [
       ['pinheiros', 'Pinheiros'],
       ['higienopolis', 'Higienópolis'],
       ['alto-de-pinheiros', 'Alto de Pinheiros'],
+      ['guarulhos', 'Guarulhos'],
     ],
   },
   {
@@ -437,6 +465,7 @@ const bairros = [
       ['vila-madalena', 'Vila Madalena'],
       ['lapa', 'Lapa'],
       ['perdizes', 'Perdizes'],
+      ['osasco', 'Osasco'],
     ],
   },
   {
@@ -462,6 +491,7 @@ const bairros = [
       ['morumbi', 'Morumbi'],
       ['perdizes', 'Perdizes'],
       ['lapa', 'Lapa'],
+      ['osasco', 'Osasco'],
     ],
   },
   {
@@ -487,6 +517,9 @@ const bairros = [
       ['itaim-bibi', 'Itaim Bibi'],
       ['perdizes', 'Perdizes'],
       ['pinheiros', 'Pinheiros'],
+      ['guarulhos', 'Guarulhos'],
+      ['santo-andre', 'Santo André'],
+      ['sao-caetano-do-sul', 'São Caetano do Sul'],
     ],
   },
   {
@@ -512,6 +545,8 @@ const bairros = [
       ['perdizes', 'Perdizes'],
       ['pinheiros', 'Pinheiros'],
       ['butanta', 'Butantã'],
+      ['guarulhos', 'Guarulhos'],
+      ['osasco', 'Osasco'],
     ],
   },
   // ---- Lote 3 (31/12/2026): 9 POA + 7 SP pra fechar chips da home ----
@@ -623,6 +658,7 @@ const bairros = [
     cidadeSlug: 'porto-alegre',
     uf: 'RS',
     cidadeAbbr: 'RS',
+    isCidade: true,
     geoRegion: 'BR-RS',
     lat: -29.917,
     lng: -51.183,
@@ -648,6 +684,7 @@ const bairros = [
     cidadeSlug: 'porto-alegre',
     uf: 'RS',
     cidadeAbbr: 'RS',
+    isCidade: true,
     geoRegion: 'BR-RS',
     lat: -29.990,
     lng: -51.084,
@@ -673,6 +710,7 @@ const bairros = [
     cidadeSlug: 'porto-alegre',
     uf: 'RS',
     cidadeAbbr: 'RS',
+    isCidade: true,
     geoRegion: 'BR-RS',
     lat: -30.081,
     lng: -51.023,
@@ -698,6 +736,7 @@ const bairros = [
     cidadeSlug: 'porto-alegre',
     uf: 'RS',
     cidadeAbbr: 'RS',
+    isCidade: true,
     geoRegion: 'BR-RS',
     lat: -29.941,
     lng: -50.991,
@@ -723,6 +762,7 @@ const bairros = [
     cidadeSlug: 'porto-alegre',
     uf: 'RS',
     cidadeAbbr: 'RS',
+    isCidade: true,
     geoRegion: 'BR-RS',
     lat: -29.951,
     lng: -51.093,
@@ -798,6 +838,7 @@ const bairros = [
     cidadeSlug: 'sao-paulo',
     uf: 'SP',
     cidadeAbbr: 'SP',
+    isCidade: true,
     geoRegion: 'BR-SP',
     lat: -23.455,
     lng: -46.533,
@@ -823,6 +864,7 @@ const bairros = [
     cidadeSlug: 'sao-paulo',
     uf: 'SP',
     cidadeAbbr: 'SP',
+    isCidade: true,
     geoRegion: 'BR-SP',
     lat: -23.532,
     lng: -46.792,
@@ -848,6 +890,7 @@ const bairros = [
     cidadeSlug: 'sao-paulo',
     uf: 'SP',
     cidadeAbbr: 'SP',
+    isCidade: true,
     geoRegion: 'BR-SP',
     lat: -23.663,
     lng: -46.531,
@@ -873,6 +916,7 @@ const bairros = [
     cidadeSlug: 'sao-paulo',
     uf: 'SP',
     cidadeAbbr: 'SP',
+    isCidade: true,
     geoRegion: 'BR-SP',
     lat: -23.694,
     lng: -46.565,
@@ -898,6 +942,7 @@ const bairros = [
     cidadeSlug: 'sao-paulo',
     uf: 'SP',
     cidadeAbbr: 'SP',
+    isCidade: true,
     geoRegion: 'BR-SP',
     lat: -23.616,
     lng: -46.555,
@@ -922,6 +967,24 @@ function tpl(b) {
   const pathHub = `/manicure-a-domicilio-${b.cidadeSlug}`;
   const nomeHub = b.cidade;
   const bairroTitle = `${b.bairro} ${b.cidadeAbbr}`; // "Independência POA" / "Vila Nova Conceição SP"
+  // --- Suporte a cidades metropolitanas (isCidade:true) ---
+  const isCidade = b.isCidade === true;
+  // Display pós-bairro: "Centro, Porto Alegre" (bairro) vs "Canoas, RS" (cidade metro)
+  const cidadeDisplay = isCidade ? b.uf : b.cidade;
+  const hubLabel = isCidade ? `${b.cidade} e região` : b.cidade;
+  // --- Meta description única por bairro (landmark + vizinhos) ---
+  const vizNomes = b.vizinhos.map((v) => v[1]);
+  const descLong = `Manicure a domicílio ${emBairro}, ${cidadeDisplay}, perto de ${b.landmarksShort}. Profissionais verificadas, atende também ${vizNomes[0]} e ${vizNomes[1]}. 5,0 no Google.`;
+  const descShort = `Manicure a domicílio ${emBairro}, ${cidadeDisplay}, perto de ${b.landmarksShort}. Profissionais verificadas, atende também ${vizNomes[0]}. 5,0 no Google.`;
+  const metaDesc = descLong.length <= 160 ? descLong : descShort;
+  // --- Title com fallback curto quando passa de 60 chars ---
+  const titleFull = `Manicure a Domicílio ${b.prep} ${bairroTitle}, Hoje | NailNow`;
+  const titleShort = `Manicure a Domicílio ${b.prep} ${bairroTitle} | NailNow`;
+  const pageTitle = titleFull.length <= 60 ? titleFull : titleShort;
+  // --- LocalBusiness areaServed: pra cidades metro, bairro não é containedIn do cidade (são cidades sibling) ---
+  const areaServedJson = isCidade
+    ? `{ "@type": "City", "name": "${b.bairro}", "containedInPlace": { "@type": "AdministrativeArea", "name": "${b.uf}" } }`
+    : `{ "@type": "City", "name": "${b.bairro}", "containedInPlace": { "@type": "City", "name": "${b.cidade}" } },\n          { "@type": "City", "name": "${b.cidade}" }`;
   const vizinhosHtml = b.vizinhos
     .map(([slug, nome]) => `              <a href="/manicure-a-domicilio-${slug}">${nome}</a>`)
     .join('\n');
@@ -942,7 +1005,7 @@ function tpl(b) {
     <meta name="theme-color" content="#F45CA2" />
     <meta name="apple-mobile-web-app-title" content="NailNow" />
     <meta name="format-detection" content="telephone=no" />
-    <meta name="description" content="Manicure a domicílio ${emBairro}, ${b.cidade}, com profissional verificada. Pedicure, gel e alongamento em casa. 5,0 no Google (49 avaliações)." />
+    <meta name="description" content="${metaDesc}" />
     <meta name="keywords" content="manicure a domicilio ${b.bairro.toLowerCase()}, manicure em casa ${b.bairro.toLowerCase()} ${b.cidadeAbbr.toLowerCase()}, pedicure a domicilio ${b.bairro.toLowerCase()}, ${b.keywordsExtras}, manicure a domicilio ${b.cidade.toLowerCase()}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://nailnow.app/${b.slug}" />
@@ -955,7 +1018,7 @@ function tpl(b) {
     <meta property="og:site_name" content="NailNow" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="Manicure a Domicílio ${b.prep === 'em' ? 'em' : b.prep} ${bairroTitle}, Hoje | NailNow" />
+    <meta property="og:title" content="${pageTitle}" />
     <meta property="og:description" content="Manicure a domicílio ${emBairro} com profissionais verificadas. Atendemos ${b.landmarksOg}. 5,0 no Google, agende em minutos." />
     <meta property="og:url" content="https://nailnow.app/${b.slug}" />
     <meta property="og:image" content="https://nailnow.app/assets/nail1-og.jpg" />
@@ -964,10 +1027,10 @@ function tpl(b) {
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="NailNow, manicure e pedicure a domicílio" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Manicure a Domicílio ${b.prep} ${bairroTitle}, Hoje | NailNow" />
+    <meta name="twitter:title" content="${pageTitle}" />
     <meta name="twitter:description" content="Manicure a domicílio ${emBairro} com profissionais verificadas. Atendemos ${b.landmarksOg}. 5,0 no Google, agende em minutos." />
     <meta name="twitter:image" content="https://nailnow.app/assets/nail1-og.jpg" />
-    <title>Manicure a Domicílio ${b.prep} ${bairroTitle}, Hoje | NailNow</title>
+    <title>${pageTitle}</title>
     <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-var-latin.woff2" crossorigin />
     <link rel="stylesheet" href="/assets/fonts/fonts.css" />
     <link rel="stylesheet" href="/styles.css" />
@@ -999,14 +1062,14 @@ function tpl(b) {
       {
         "@context": "https://schema.org",
         "@type": "Service",
-        "name": "Manicure a domicílio ${emBairro}, ${b.cidade}",
+        "name": "Manicure a domicílio ${emBairro}, ${cidadeDisplay}",
         "serviceType": "manicure a domicílio",
         "provider": { "@type": "Organization", "name": "NailNow", "url": "https://nailnow.app/" },
-        "areaServed": { "@type": "City", "name": "${b.bairro}", "containedInPlace": { "@type": "City", "name": "${b.cidade}" } },
+        "areaServed": ${isCidade ? `{ "@type": "City", "name": "${b.bairro}", "containedInPlace": { "@type": "AdministrativeArea", "name": "${b.uf}" } }` : `{ "@type": "City", "name": "${b.bairro}", "containedInPlace": { "@type": "City", "name": "${b.cidade}" } }`},
         "availableChannel": {
           "@type": "ServiceChannel",
           "serviceUrl": "https://nailnow.app/${b.slug}",
-          "serviceLocation": { "@type": "Place", "name": "Atendimento a domicílio ${emBairro}, ${b.cidade}" }
+          "serviceLocation": { "@type": "Place", "name": "Atendimento a domicílio ${emBairro}, ${cidadeDisplay}" }
         }
       }
     </script>
@@ -1020,8 +1083,7 @@ function tpl(b) {
         "url": "https://nailnow.app/${b.slug}",
         "priceRange": "R$30+",
         "areaServed": [
-          { "@type": "City", "name": "${b.bairro}", "containedInPlace": { "@type": "City", "name": "${b.cidade}" } },
-          { "@type": "City", "name": "${b.cidade}" }
+          ${areaServedJson}
         ],
         "geo": { "@type": "GeoCoordinates", "latitude": ${b.lat}, "longitude": ${b.lng} },
         "sameAs": [
@@ -1051,7 +1113,7 @@ function tpl(b) {
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "NailNow", "item": "https://nailnow.app/" },
           { "@type": "ListItem", "position": 2, "name": "Manicure a domicílio", "item": "https://nailnow.app/servicos" },
-          { "@type": "ListItem", "position": 3, "name": "${nomeHub}", "item": "https://nailnow.app${pathHub}" },
+          { "@type": "ListItem", "position": 3, "name": "${hubLabel}", "item": "https://nailnow.app${pathHub}" },
           { "@type": "ListItem", "position": 4, "name": "${b.bairro}", "item": "https://nailnow.app/${b.slug}" }
         ]
       }
@@ -1152,13 +1214,13 @@ function tpl(b) {
 
     <main>
       <nav class="local-breadcrumbs" aria-label="Breadcrumb">
-        <a href="/">NailNow</a> · <a href="/servicos">Serviços</a> · <a href="${pathHub}">${nomeHub}</a> · <span aria-current="page">${b.bairro}</span>
+        <a href="/">NailNow</a> · <a href="/servicos">Serviços</a> · <a href="${pathHub}">${hubLabel}</a> · <span aria-current="page">${b.bairro}</span>
       </nav>
       <section class="local-hero">
         <div class="local-hero__grid">
           <div>
-            <span class="eyebrow">${b.bairro} · ${b.cidade} · ${b.uf}</span>
-            <h1>Manicure a Domicílio ${b.prep} ${b.bairro}, ${b.cidade}</h1>
+            <span class="eyebrow">${b.bairro} · ${cidadeDisplay} · ${b.uf}</span>
+            <h1>Manicure a Domicílio ${b.prep} ${b.bairro}, ${cidadeDisplay}</h1>
             <p>Agende manicure, pedicure, esmaltação em gel e alongamento a domicílio ${emBairro} com profissionais verificadas pela NailNow. Atendimento no seu endereço na ${b.landmarksOg}, em casa, no trabalho, no hotel ou em eventos.</p>
             <p>Sem precisar sair de casa nem enfrentar trânsito. A NailNow conecta você a manicures que atendem ${emBairro} e região, com agenda real e agendamento em minutos pelo app.</p>
             <div class="local-links">
