@@ -1790,13 +1790,29 @@
         }
         .nn-home .nn-how--screens .nn-step--screen h3{margin-bottom:6px;font-family:'Montserrat','Inter',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;color:#83506A;letter-spacing:.01em;font-size:1.05rem}
         .nn-home .nn-how--screens .nn-step--screen p{color:var(--nn-ink-soft);line-height:1.5}
-        /* setas entre passos removidas — flow natural, sem narrativa forçada */
-        .nn-home .nn-how--screens .nn-step--screen::after{display:none !important}
+        /* setas entre passos */
+        .nn-home .nn-how--screens .nn-step--screen:not(:last-child)::after{
+          content:"→";
+          position:absolute;
+          right:calc(-1 * clamp(14px,1.8vw,36px) / 2);
+          top:50%;
+          transform:translate(50%,-50%);
+          font-size:2.2rem;line-height:1;
+          color:#83506A;
+          font-weight:300;
+          pointer-events:none;
+        }
         @media (max-width:820px){
           .nn-home .nn-how--screens .nn-steps{
-            grid-template-columns:1fr;gap:56px;
+            grid-template-columns:1fr;gap:72px;
           }
           .nn-home .nn-how--screens .nn-step__phone{max-width:280px}
+          .nn-home .nn-how--screens .nn-step--screen:not(:last-child)::after{
+            content:"↓";
+            right:auto;left:50%;top:auto;bottom:-44px;
+            transform:translate(-50%,0);
+            font-size:1.8rem;
+          }
         }
 
         /* ───── Moment stats: faixa com "+500 / 7 dias" dentro da secao .nn-moment ───── */
@@ -2046,6 +2062,11 @@
           margin-top:4px;line-height:1.1;letter-spacing:.01em;
           text-transform:uppercase;
         }
+        .nn-home .nn-section-head--nowrap{max-width:none}
+        .nn-home .nn-section-head--nowrap h2{white-space:nowrap;font-size:clamp(1.2rem,2.3vw,2rem)}
+        @media (max-width:820px){
+          .nn-home .nn-section-head--nowrap h2{white-space:normal;font-size:clamp(1.3rem,5vw,1.7rem)}
+        }
         .nn-home .nn-section-head .nn-tag{font-size:.68rem;letter-spacing:.14em}
         .nn-home .nn-steps{gap:14px}
         .nn-home .nn-step{padding:22px 20px}
@@ -2206,7 +2227,7 @@
         <!-- BAIRROS ATENDIDOS -->
         <section class="nn-areas nn-reveal" aria-label="Bairros e cidades atendidas">
           <div class="nn-wrap">
-            <div class="nn-section-head">
+            <div class="nn-section-head nn-section-head--nowrap">
               <h2>Cidades e bairros atendidos</h2>
             </div>
             <div class="nn-areas-grid">
